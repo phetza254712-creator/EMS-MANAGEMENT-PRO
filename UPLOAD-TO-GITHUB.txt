@@ -1,0 +1,18 @@
+เริ่มโปรเจกต์ใหม่บน GitHub
+
+ชื่อ Repository ที่แนะนำ: EMS-MANAGEMENT-PRO
+
+1) เปิด https://github.com/new
+2) Repository name: EMS-MANAGEMENT-PRO
+3) เลือก Private ถ้ามีข้อมูลบริษัทจริงและต้องการจำกัดผู้เข้าถึง (แนะนำ)
+4) ไม่ต้องติ๊ก Add a README หรือ .gitignore เพราะในไฟล์ ZIP มีให้ครบแล้ว
+5) กด Create repository
+6) แตก ZIP EMS-MANAGEMENT-PRO.zip
+7) อัปโหลดไฟล์และโฟลเดอร์ทั้งหมดด้านในไปไว้ที่ root ของ repository (ต้องเห็น index.html, package.json, src, public, tests, .github อยู่ระดับแรก)
+8) Commit changes เข้า branch main
+9) เปิด Actions ตรวจ workflow ทั้งสองรายการ
+10) เปิด Settings > Pages และตั้ง Source เป็น GitHub Actions
+11) รอ workflow Deploy สำเร็จ แล้วเปิด URL ที่ GitHub Pages แสดง
+
+ตั้ง Google Drive: ดูหัวข้อ Google Drive Backup ใน README.md
+ห้ามอัปโหลด OAuth Client Secret, API key หรือไฟล์ข้อมูล EMS จริงลง repository
